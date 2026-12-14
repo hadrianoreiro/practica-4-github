@@ -165,3 +165,10 @@ El mantenimiento preventivo ayuda a reducir averías y a conservar el ordenador 
 ---
 
 *Fin de la guía técnica.*
+
+
+## Publicación y sincronización del proyecto
+
+Este proyecto se ha publicado en GitHub para facilitar su almacenamiento, consulta y sincronización entre diferentes equipos.
+
+El repositorio remoto permite compartir los cambios y mantener una copia del proyecto en Internet.
