@@ -16,7 +16,8 @@ Esta guía explica cuáles son los principales componentes de un ordenador, para
 - [4. Cómo identificar los componentes](#4-cómo-identificar-los-componentes)
 - [5. Comprobación en el sistema operativo](#5-comprobación-en-el-sistema-operativo)
 - [6. Problemas habituales](#6-problemas-habituales)
-- [7. Referencias](#7-referencias)
+- [7. Mantenimiento preventivo](#7-mantenimiento-preventivo)
+- [8. Referencias](#8-referencias)
 
 ---
 
@@ -137,7 +138,19 @@ Algunos problemas pueden estar relacionados con los componentes:
 
 > **Importante:** estas comprobaciones son orientativas. Si el problema continúa, apaga el equipo y solicita ayuda técnica.
 
-## 7. Referencias
+## 7. Mantenimiento preventivo
+
+El mantenimiento preventivo ayuda a reducir averías y a conservar el ordenador en buenas condiciones. Algunas tareas sencillas son:
+
+1. Mantener despejadas las entradas y salidas de aire de la caja.
+2. Limpiar el polvo exterior con el equipo apagado y desconectado.
+3. Comprobar periódicamente que los ventiladores giran sin ruidos extraños.
+4. Mantener actualizado el sistema operativo y los controladores desde fuentes oficiales.
+5. Realizar copias de seguridad de los archivos importantes.
+
+> **Consejo:** antes de limpiar el interior del equipo, apágalo, desconéctalo y consulta las indicaciones del fabricante. No utilices líquidos directamente sobre los componentes.
+
+## 8. Referencias
 
 - [Crucial: guía sobre memoria y almacenamiento](https://www.crucial.com/articles)
 - [Intel: información sobre procesadores](https://www.intel.com/content/www/us/en/products/details/processors.html)
