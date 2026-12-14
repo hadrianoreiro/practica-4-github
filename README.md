@@ -172,3 +172,8 @@ El mantenimiento preventivo ayuda a reducir averías y a conservar el ordenador 
 Este proyecto se ha publicado en GitHub para facilitar su almacenamiento, consulta y sincronización entre diferentes equipos.
 
 El repositorio remoto permite compartir los cambios y mantener una copia del proyecto en Internet.
+
+
+## Edición realizada desde GitHub
+
+Esta modificación se ha realizado directamente desde la plataforma web de GitHub.
