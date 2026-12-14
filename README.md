@@ -111,7 +111,9 @@ Para reconocer los componentes de un ordenador de sobremesa, sigue estos pasos:
 
 ## 5. Comprobación en el sistema operativo
 
-También puedes consultar información del hardware sin abrir el ordenador. En Windows, la herramienta `msinfo32` muestra un resumen del sistema. En Linux, algunos comandos permiten consultar datos de la CPU, la memoria y los discos.
+También puedes consultar información del hardware sin abrir el ordenador. En Windows, pulsa `Windows + R`, escribe `msinfo32` y acepta para abrir Información del sistema. También puedes abrir el Administrador de tareas y consultar la pestaña **Rendimiento** para ver datos de CPU, memoria, discos y GPU.
+
+En Linux, algunos comandos permiten consultar datos de la CPU, la memoria y los discos. Abre un terminal y ejecuta los siguientes comandos por separado:
 
 Ejemplos de comandos en Linux:
 
@@ -128,6 +130,8 @@ lspci
 | `free -h` | Uso y capacidad de memoria | Consultar RAM |
 | `lsblk` | Discos y particiones | Consultar almacenamiento |
 | `lspci` | Dispositivos PCI | Identificar hardware conectado |
+
+Después de ejecutar cada comando, revisa la información que aparece y cierra el terminal cuando termines. Estos comandos consultan información; no modifican la configuración del equipo.
 
 ## 6. Problemas habituales
 
