@@ -57,6 +57,8 @@ La *CPU* o procesador ejecuta instrucciones y realiza gran parte de los cálculo
 
 La **memoria RAM** guarda temporalmente los datos y programas que se están utilizando. Es una memoria rápida, pero su contenido se pierde cuando se apaga el ordenador. Tener más RAM puede ayudar a trabajar con varios programas a la vez.
 
+La capacidad de la memoria RAM se mide normalmente en gigabytes (GB). Si la memoria disponible se agota, el sistema puede utilizar parte del almacenamiento como memoria virtual, que suele ser más lenta. Antes de ampliar la RAM hay que comprobar qué tipo de memoria admite la placa base, cuántas ranuras están libres y cuál es la capacidad máxima compatible.
+
 ### 3.4 Almacenamiento
 
 El almacenamiento conserva los archivos incluso cuando el equipo está apagado. Los tipos más habituales son:
