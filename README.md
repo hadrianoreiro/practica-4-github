@@ -177,3 +177,9 @@ El repositorio remoto permite compartir los cambios y mantener una copia del pro
 ## Edición realizada desde GitHub
 
 Esta modificación se ha realizado directamente desde la plataforma web de GitHub.
+
+## Recomendaciones de seguridad
+
+- Mantener el sistema operativo y los programas actualizados.
+- Utilizar contraseñas seguras para proteger los equipos y las cuentas.
+- Realizar copias de seguridad periódicas para evitar la pérdida de información.
